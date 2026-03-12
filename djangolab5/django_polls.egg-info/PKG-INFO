@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: django-polls
+Version: 0.1
+Summary: A Django app to conduct web-based polls.
+Author: Your Name
+Author-email: yourname@example.com
+Classifier: Programming Language :: Python :: 3
+Classifier: Framework :: Django
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.6
+Requires-Dist: Django>=3.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
